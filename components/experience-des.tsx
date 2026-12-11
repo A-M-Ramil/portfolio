@@ -158,7 +158,7 @@ const Experience = ({ heading, imgSrc, subheading }: ExperienceProps) => {
             delayChildren: 0.25,
           }}
           // className="relative  block text-4xl font-bold text-darker/[0.7] transition-colors duration-500 group-hover:text-black md:text-6xl"
-          className="relative block text-left font-playfair text-4xl text-[#E5E5E5]/50 transition-colors duration-500 group-hover:text-white md:text-6xl"
+          className="relative block text-left font-playfair text-4xl text-[#E5E5E5]/50 max-sm:text-[#E5E5E5]/85 transition-colors duration-500 group-hover:text-white md:text-6xl"
         >
           {heading.split("").map((l, i) => (
             <motion.span
@@ -170,12 +170,14 @@ const Experience = ({ heading, imgSrc, subheading }: ExperienceProps) => {
               className="inline-block"
               key={i}
             >
-              {l}
+              {/* {l} */}
+              {/* inline-block spans swallow a plain space ("WorkExperience"), so use a non-breaking one */}
+              {l === " " ? "\u00A0" : l}
             </motion.span>
           ))}
         </motion.span>
         {/* <span className="  mt-2 block text-base text-5 transition-colors duration-500 group-hover:text-black"></span> */}
-        <span className="mt-2 block text-left text-sm md:text-base text-[#A3A3A3]/50 transition-colors duration-500 group-hover:text-[#A3A3A3]">
+        <span className="mt-2 block text-left text-sm md:text-base text-[#A3A3A3]/50 max-sm:text-[#A3A3A3] transition-colors duration-500 group-hover:text-[#A3A3A3]">
           {subheading}
         </span>
       </div>

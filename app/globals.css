@@ -107,3 +107,20 @@
   }
 }
 ---- end shadcn theme block ---- */
+
+/* Phone-only entrance for KineticText headings (used via max-sm:animate-[kinetic-rise...]) */
+@keyframes kinetic-rise {
+  from {
+    opacity: 0;
+    transform: translateY(40%);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  [class*="kinetic-rise"] {
+    animation: none !important;
+  }
+}
