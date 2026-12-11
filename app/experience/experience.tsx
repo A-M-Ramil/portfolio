@@ -6,6 +6,7 @@ import { HeroHighlight_rev } from "@/components/ui/hero-reverse";
 import Experience from "@/components/experience-des";
 import { Separator } from "@/components/ui/seperator";
 import BubbleText from "@/components/ui/textBubble";
+import { KineticText } from "@/components/ui/texty";
 
 const Home = () => {
   const refA = useRef<HTMLDivElement>(null);
@@ -26,10 +27,11 @@ const Home = () => {
 
   return (
     <div className="snap-y mx-2 snap-mandatory   no-scrollbar">
+      {/* ---- OLD HEADER (light theme, BubbleText) ----
       <section ref={refA} className="h-[29.33vh]  snap-center ">
         <div className="flex items-end md:justify-center  h-[29.33vh]">
           <h1
-            className="text-[29vw] leading-[5.9rem] tracking-[-.6rem] min-[460px]:text-[27vw] min-[520px]:text-[23vw] sm:text-[19vw] 
+            className="text-[29vw] leading-[5.9rem] tracking-[-.6rem] min-[460px]:text-[27vw] min-[520px]:text-[23vw] sm:text-[19vw]
         md:text-[16.5vw] md:leading-[8rem] lg:text-[11vw] lg:leading-[9rem] xl:tracking-[-0.9rem] 2xl:tracking-[-1.6rem] xl:leading-[13rem] 2xl:text-[14vw] min-[1900px]:leading-none  text-black"
           >
             <BubbleText text="Munim Ramil" />
@@ -44,10 +46,38 @@ const Home = () => {
       >
         {" "}
         <div
-          className="text-[20vw] leading-[6.9rem] tracking-[-.6rem]   sm:text-[19vw] 
+          className="text-[20vw] leading-[6.9rem] tracking-[-.6rem]   sm:text-[19vw]
       md:text-[16.5vw] md:leading-[8rem] lg:text-[12vw] overflow-hidden lg:leading-[9rem] xl:tracking-[-0.9rem] 2xl:tracking-[-1.6rem] md:justify-center  xl:leading-[13rem] 2xl:text-[14vw] min-[1900px]:leading-none flex items-end  text-black  h-[24vh] "
         >
           <BubbleText text="Experience" />
+        </div>
+        <Separator orientation="horizontal" />
+      </section>
+      ---- END OLD HEADER ---- */}
+
+      <section ref={refA} className="h-[29.33vh] snap-center ">
+        <div className="flex items-end md:justify-center  h-[29vh]">
+          <div
+            // old: className="font-playfair text-[29vw] tracking-[-.6rem] min-[460px]:text-[27vw] lg:tracking-tighter min-[520px]:text-[23vw] sm:text-[19vw] md:text-[16.5vw] lg:text-[11vw] 2xl:text-[14vw] leading-none text-white"
+            className=" font-playfair text-[29vw] tracking-[-.6rem]  min-[460px]:text-[27vw] lg:tracking-tighter min-[520px]:text-[23vw] sm:text-[19vw]
+        md:text-[16.5vw]  lg:text-[min(11vw,22vh)] leading-none  text-white"
+          >
+            <KineticText text="munim ramil" />
+          </div>
+        </div>
+        <Separator orientation="horizontal" />
+      </section>
+
+      <section
+        ref={refB}
+        className={`h-[24vh] items-end   flex flex-col  ${sticky ? "sticky " : ""}`}
+      >
+        <div
+          // old: className="font-playfair text-[15vw] min-[460px]:text-[15vw] min-[520px]:text-[15vw] sm:text-[10vw] md:text-[10vw] lg:tracking-tighter lg:text-[8vw] md:justify-center 2xl:text-[6vw] flex items-end text-white h-[24vh]"
+          className=" font-playfair text-[15vw] min-[460px]:text-[15vw] min-[520px]:text-[15vw] sm:text-[10vw]
+        md:text-[10vw] lg:tracking-tighter lg:text-[min(7vw,14vh)]  md:justify-center  flex items-end  text-white  h-[24vh] "
+        >
+          <KineticText text="Experience" />
         </div>
         <Separator orientation="horizontal" />
       </section>

@@ -1,6 +1,13 @@
 import type { Metadata } from "next";
+// shadcn setup (Tailwind v4 / Next 15) broke this Next 14 project: "Unknown font Geist".
+// import { Inter, Geist } from "next/font/google";
 import { Inter } from "next/font/google";
 import "./globals.css";
+import PageLoader from "@/components/page-loader";
+import SiteCursor from "@/components/site-cursor";
+// import { cn } from "@/lib/utils";
+
+// const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -22,8 +29,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
+    // <html lang="en" className={cn("!no-scrollbar scroll-smooth", "font-sans", geist.variable)}>
     <html lang="en" className="!no-scrollbar scroll-smooth">
-      <body className={inter.className}>{children}</body>
+      {/* <body className={inter.className}>{children}</body> */}
+      <body className={inter.className}>
+        {children}
+        <PageLoader />
+        <SiteCursor />
+      </body>
     </html>
   );
 }

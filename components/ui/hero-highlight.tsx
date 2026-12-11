@@ -7,10 +7,13 @@ export const HeroHighlight = ({
   children,
   className,
   containerClassName,
+  dotClassName = "bg-dot-thick-darker",
 }: {
   children: React.ReactNode;
   className?: string;
   containerClassName?: string;
+  // colour of the dot pattern revealed under the cursor (default keeps the old look)
+  dotClassName?: string;
 }) => {
   let mouseX = useMotionValue(0);
   let mouseY = useMotionValue(0);
@@ -35,7 +38,11 @@ export const HeroHighlight = ({
       onMouseMove={handleMouseMove}
     >
       <motion.div
-        className="pointer-events-none bg-dot-thick-darker  absolute inset-0 opacity-0 transition duration-300 group-hover:opacity-100"
+        // className="pointer-events-none bg-dot-thick-darker  absolute inset-0 opacity-0 transition duration-300 group-hover:opacity-100"
+        className={cn(
+          "pointer-events-none absolute inset-0 opacity-0 transition duration-300 group-hover:opacity-100",
+          dotClassName,
+        )}
         style={{
           WebkitMaskImage: useMotionTemplate`
             radial-gradient(

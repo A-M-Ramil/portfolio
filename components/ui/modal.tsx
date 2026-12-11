@@ -105,7 +105,8 @@ export const ModalBody = ({
           <motion.div
             ref={modalRef}
             className={cn(
-              "min-h-[50%] max-w-[90%] max-h-[80%] md:max-w-[70%] xl:max-w-[45%] bg-black dark:bg-neutral-950 border border-transparent dark:border-neutral-800 rounded-2xl relative z-50 flex flex-col flex-1 overflow-hidden",
+              // "min-h-[50%] max-w-[90%] max-h-[80%] md:max-w-[70%] xl:max-w-[45%] bg-black dark:bg-neutral-950 border border-transparent dark:border-neutral-800 rounded-2xl relative z-50 flex flex-col flex-1 overflow-hidden",
+              "min-h-[50%] max-w-[90%] max-h-[85%] md:max-w-[70%] xl:max-w-[45%] bg-gradient-to-b from-[#141414] to-[#050505] text-[#A3A3A3] border border-[#E5E5E5]/15 shadow-[0_0_80px_rgba(0,0,0,0.9)] rounded-2xl relative z-50 flex flex-col flex-1 overflow-hidden",
               className,
             )}
             initial={{
@@ -131,6 +132,8 @@ export const ModalBody = ({
               damping: 15,
             }}
           >
+            {/* same noise texture as the pages */}
+            <FuzzyOverlay />
             <CloseIcon />
 
             {children}
@@ -151,7 +154,8 @@ export const ModalContent = ({
   return (
     <div
       className={cn(
-        "flex flex-col overflow-y-scroll no-scrollbar scroll-smooth flex-1 p-8 md:p-10",
+        // "flex flex-col overflow-y-scroll no-scrollbar scroll-smooth flex-1 p-8 md:p-10",
+        "relative z-10 flex flex-col overflow-y-scroll no-scrollbar scroll-smooth flex-1 p-8 md:p-10",
         className,
       )}
     >
@@ -168,7 +172,8 @@ export const ModalFooter = ({
   className?: string;
 }) => {
   return (
-    <div className={cn("flex justify-end p-4  bg-black", className)}>
+    // <div className={cn("flex justify-end p-4  bg-black", className)}>
+    <div className={cn("relative z-10 flex justify-end p-4 bg-[#E5E5E5]/5 border-t border-[#E5E5E5]/10", className)}>
       {children}
     </div>
   );
@@ -188,7 +193,8 @@ const Overlay = ({ className }: { className?: string }) => {
         opacity: 0,
         backdropFilter: "blur(0px)",
       }}
-      className={`fixed inset-0 h-full w-full bg-black bg-opacity-50 z-50 ${className}`}
+      // className={`fixed inset-0 h-full w-full bg-black bg-opacity-50 z-50 ${className}`}
+      className={`fixed inset-0 h-full w-full bg-black bg-opacity-70 z-50 ${className}`}
     ></motion.div>
   );
 };
@@ -198,7 +204,8 @@ const CloseIcon = () => {
   return (
     <button
       onClick={() => setOpen(false)}
-      className="absolute top-4 right-4 group"
+      // className="absolute top-4 right-4 group"
+      className="absolute top-4 right-4 z-20 group grid place-content-center h-8 w-8 rounded-full bg-[#E5E5E5]/5 border border-[#E5E5E5]/15 transition-colors duration-300 hover:bg-[#E5E5E5]/15"
     >
       <svg
         xmlns="http://www.w3.org/2000/svg"

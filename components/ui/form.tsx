@@ -10,7 +10,7 @@ export default function SignupForm() {
     console.log("Form submitted");
   };
   return (
-    <div className="h-full w-full mx-auto rounded-2xl border border-darker/[0.1] p-4 md:p-8 shadow-input bg-20/[0.3]">
+    <div className="h-full w-full mx-auto rounded-2xl border border-darker/[0.1] p-4 md:p-8 shadow-input bg-[#0e0e0e]">
       <LabelInputContainer className=" mb-4 ">
         <Input id="Name" placeholder="Name" type="text" />
       </LabelInputContainer>
@@ -26,7 +26,7 @@ export default function SignupForm() {
         <Input id="message" placeholder="Write in details" type="text" />
       </LabelInputContainer>
       <motion.button
-        className="bg-gradient-to-br relative group/btn from-60 to-60 block bg-60 w-full text-darker/[0.9] rounded-md h-10 font-medium shadow-[0px_1px_0px_0px_var(10)_inset,0px_-1px_0px_0px_var(--zinc-800)_inset]"
+        className="bg-gradient-to-br relative group/btn from-[#7e7e7e] to-[#7e7e7e] block bg-[#7e7e7e] w-full text-[#0e0e0e] rounded-md h-10 font-medium shadow-[0px_1px_0px_0px_var(10)_inset,0px_-1px_0px_0px_var(--zinc-800)_inset]"
         type="submit"
         whileTap={{ scale: 0.9 }}
         transition={{ type: "spring", stiffness: 400, damping: 17 }}
@@ -43,8 +43,8 @@ export default function SignupForm() {
 const BottomGradient = () => {
   return (
     <>
-      <span className="group-hover/btn:opacity-100 block transition duration-500 opacity-0 absolute h-px w-full -bottom-px inset-x-0 bg-gradient-to-r from-transparent via-primary to-transparent" />
-      <span className="group-hover/btn:opacity-100 blur-sm block transition duration-500 opacity-0 absolute h-px w-1/2 mx-auto -bottom-px inset-x-10 bg-gradient-to-r from-transparent via-primary to-transparent" />
+      <span className="group-hover/btn:opacity-100 block transition duration-500 opacity-0 absolute h-px w-full -bottom-px inset-x-0 bg-gradient-to-r from-transparent via-black to-transparent" />
+      <span className="group-hover/btn:opacity-100 blur-sm block transition duration-500 opacity-0 absolute h-px w-1/2 mx-auto -bottom-px inset-x-10 bg-gradient-to-r from-transparent via-black to-transparent" />
     </>
   );
 };

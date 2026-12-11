@@ -4,8 +4,10 @@ import { useCallback, useEffect, useRef } from "react";
 
 import { cn } from "@/utils/cn";
 
-const morphTime = 1;
-const cooldownTime = 0.5;
+// const morphTime = 1;
+// const cooldownTime = 0.5;
+const morphTime = 1.5; // how long one word melts into the next
+const cooldownTime = 1.5; // how long each word stays readable
 
 const useMorphingText = (texts: string[]) => {
   const textIndexRef = useRef(0);
@@ -139,7 +141,10 @@ export const MorphingText: React.FC<MorphingTextProps> = ({
 }) => (
   <div
     className={cn(
-      "relative mx-auto h-16 w-full  text-center  leading-none font-bold filter-[url(#threshold)_blur(0.6px)] md:h-24 ",
+      // "relative mx-auto h-16 w-full  text-center  leading-none font-bold filter-[url(#threshold)_blur(0.6px)] md:h-24 ",
+      // filter-[...] is Tailwind v4 syntax; on Tailwind 3 it generated nothing, so the
+      // threshold (liquid) filter never applied. [filter:...] works on v3.
+      "relative mx-auto h-16 w-full  text-center  leading-none font-bold [filter:url(#threshold)_blur(0.6px)] md:h-24 ",
       className,
     )}
   >

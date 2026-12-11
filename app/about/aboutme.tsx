@@ -30,8 +30,9 @@ const Home = () => {
       <section ref={refA} className="h-[29.33vh] snap-center ">
         <div className="flex items-end md:justify-center  h-[29vh]">
           <div
+            // old: className="font-playfair text-[29vw] tracking-[-.6rem] min-[460px]:text-[27vw] lg:tracking-tighter min-[520px]:text-[23vw] sm:text-[19vw] md:text-[16.5vw] lg:text-[11vw] 2xl:text-[14vw] leading-none text-white"
             className=" font-playfair text-[29vw] tracking-[-.6rem]  min-[460px]:text-[27vw] lg:tracking-tighter min-[520px]:text-[23vw] sm:text-[19vw] 
-        md:text-[16.5vw]  lg:text-[11vw]     2xl:text-[14vw] leading-none  text-white"
+        md:text-[16.5vw]  lg:text-[min(11vw,22vh)] leading-none  text-white"
           >
             <KineticText text="munim ramil" />
           </div>
@@ -46,8 +47,9 @@ const Home = () => {
         }`}
       >
         <div
+          // old: className="font-playfair text-[15vw] min-[460px]:text-[15vw] min-[520px]:text-[15vw] sm:text-[10vw] md:text-[10vw] lg:tracking-tighter lg:text-[8vw] md:justify-center 2xl:text-[6vw] flex items-end text-white h-[24vh]"
           className=" font-playfair text-[15vw] min-[460px]:text-[15vw] min-[520px]:text-[15vw] sm:text-[10vw] 
-        md:text-[10vw] lg:tracking-tighter lg:text-[8vw]  md:justify-center   2xl:text-[6vw]  flex items-end  text-white  h-[24vh] "
+        md:text-[10vw] lg:tracking-tighter lg:text-[min(7vw,14vh)]  md:justify-center  flex items-end  text-white  h-[24vh] "
         >
           <KineticText text="About" />
         </div>

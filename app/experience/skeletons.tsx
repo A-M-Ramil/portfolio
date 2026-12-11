@@ -5,10 +5,16 @@ export const Education = () => {
   return (
     <ModalBody>
       <ModalContent>
-        <h4 className="text-lg md:text-2xl  font-extrabold text-center mb-8">
+        <h4
+          // className="text-lg md:text-2xl  font-extrabold text-center mb-8"
+          className="font-playfair text-2xl md:text-4xl text-[#E5E5E5] text-center mb-4"
+        >
           Educational Background
         </h4>
-        <h6 className="text-lg md:text-1xl  font-extrabold text-center mb-8">
+        <h6
+          // className="text-lg md:text-1xl  font-extrabold text-center mb-8"
+          className="text-sm md:text-base uppercase tracking-[0.2em] text-[#A3A3A3] text-center mb-8"
+        >
           My Developer Journey
         </h6>
         <div className="flex justify-center ">
@@ -17,10 +23,56 @@ export const Education = () => {
             alt="Educational Background"
             width="900"
             height="1200"
-            className="rounded-lg h-fit w-[90%] object-cover flex-shrink-0"
+            // className="rounded-lg h-fit w-[90%] object-cover flex-shrink-0"
+            className="rounded-xl h-fit w-[90%] object-cover flex-shrink-0 border border-[#E5E5E5]/10 opacity-[0.85] brightness-90 transition-all duration-500 hover:opacity-100 hover:brightness-100"
           />
         </div>
-        <div className="py-10 text-justify leading-5 text-pretty text-sm flex flex-wrap gap-x-4 gap-y-6 tracking-wide  items-start justify-start w-[90%] mx-auto">
+        <div
+          // className="py-10 text-justify leading-5 text-pretty text-sm flex flex-wrap gap-x-4 gap-y-6 tracking-wide  items-start justify-start w-[90%] mx-auto"
+          className="py-10 text-left leading-7 text-pretty text-sm text-[#A3A3A3] [&_b]:text-[#E5E5E5] [&_b]:font-semibold flex flex-wrap gap-x-4 gap-y-6 tracking-wide  items-start justify-start w-[90%] mx-auto"
+        >
+          <div className="w-full flex flex-wrap gap-2 justify-center">
+            <span className="px-3 py-1 rounded-full bg-[#E5E5E5]/10 border border-[#E5E5E5]/20 text-[#E5E5E5] text-xs">
+              BSc CSE · Jan 2022 – Jul 2026
+            </span>
+            <span className="px-3 py-1 rounded-full bg-[#E5E5E5]/10 border border-[#E5E5E5]/20 text-[#E5E5E5] text-xs">
+              CGPA 3.85 / 4.00
+            </span>
+            <span className="px-3 py-1 rounded-full bg-[#E5E5E5]/10 border border-[#E5E5E5]/20 text-[#E5E5E5] text-xs">
+              VC&apos;s &amp; Dean&apos;s List × 8
+            </span>
+          </div>
+
+          <p>
+            I completed my <b>Bachelor of Science</b> in{" "}
+            <b>Computer Science and Engineering</b> at <b>BRAC University</b>{" "}
+            (January 2022 – July 2026), graduating with a <b>CGPA of 3.85</b>{" "}
+            out of 4.00. I made the <b>Vice Chancellor&apos;s and Dean&apos;s
+            List</b> in 8 of my 12 semesters.
+          </p>
+
+          <p>
+            Key coursework included <b>Artificial Intelligence</b>,{" "}
+            <b>Blockchain &amp; Cryptocurrencies</b>, <b>VLSI Design</b>,{" "}
+            <b>Operating Systems</b>, <b>Algorithms</b> and{" "}
+            <b>Software Engineering</b>, all grounded in a solid foundation of
+            mathematics and statistics.
+          </p>
+
+          <p>
+            Outside the classroom I spent my time on research and development
+            in blockchain and decentralized identity, building Web3 platforms,
+            custom PC builds and microcontroller projects, and strength
+            training.
+          </p>
+
+          <p>
+            Before university, I completed my HSC at <b>Notre Dame College</b>{" "}
+            (2018 – 2021) with an <b>A+</b>, one of the most esteemed
+            institutions in Bangladesh.
+          </p>
+
+          {/* ---- OLD EDUCATION TEXT (still says "currently pursuing" and "top 1%") ----
           <p>
             I’m currently pursuing a <b>Bachelor’s degree</b> in{" "}
             <b>Computer Science and Engineering</b> at <b>BRAC University</b>,
@@ -41,12 +93,14 @@ export const Education = () => {
             passionate about learning and growing, and I’m always seeking new
             opportunities to expand my knowledge and skills.
           </p>
+          ---- END OLD EDUCATION TEXT ---- */}
         </div>
       </ModalContent>
       <ModalFooter className="gap-4">
         <a
           href="/contacts"
-          className="bg-black text-white dark:bg-white dark:text-black text-sm px-4 py-1 rounded-md border border-black w-28"
+          // className="bg-black text-white dark:bg-white dark:text-black text-sm px-4 py-1 rounded-md border border-black w-28"
+          className="text-center text-sm font-bold px-5 py-2 rounded-xl whitespace-nowrap bg-[#E5E5E5] text-black border border-[#E5E5E5] transition-all duration-300 hover:shadow-[0_0_20px_rgba(229,229,229,0.3)]"
         >
           Contact Me
         </a>
@@ -59,10 +113,16 @@ export const Blockchain = () => {
   return (
     <ModalBody>
       <ModalContent>
-        <h4 className="text-lg md:text-2xl  font-extrabold text-center mb-8">
+        <h4
+          // className="text-lg md:text-2xl  font-extrabold text-center mb-8"
+          className="font-playfair text-2xl md:text-4xl text-[#E5E5E5] text-center mb-4"
+        >
           A Journey of Blocks
         </h4>
-        <h6 className="text-lg md:text-1xl  font-extrabold text-center mb-8">
+        <h6
+          // className="text-lg md:text-1xl  font-extrabold text-center mb-8"
+          className="text-sm md:text-base uppercase tracking-[0.2em] text-[#A3A3A3] text-center mb-8"
+        >
           How I ended up here-Blockchain
         </h6>
         <div className="flex justify-center ">
@@ -71,10 +131,14 @@ export const Blockchain = () => {
             alt="Blockchain"
             width="900"
             height="1200"
-            className="rounded-lg h-fit w-[90%] object-cover flex-shrink-0"
+            // className="rounded-lg h-fit w-[90%] object-cover flex-shrink-0"
+            className="rounded-xl h-fit w-[90%] object-cover flex-shrink-0 border border-[#E5E5E5]/10 opacity-[0.85] brightness-90 transition-all duration-500 hover:opacity-100 hover:brightness-100"
           />
         </div>
-        <div className="py-10 text-justify leading-5 text-pretty text-sm flex flex-wrap gap-x-4 gap-y-6 tracking-wide  items-start justify-start w-[90%] mx-auto">
+        <div
+          // className="py-10 text-justify leading-5 text-pretty text-sm flex flex-wrap gap-x-4 gap-y-6 tracking-wide  items-start justify-start w-[90%] mx-auto"
+          className="py-10 text-left leading-7 text-pretty text-sm text-[#A3A3A3] [&_b]:text-[#E5E5E5] [&_b]:font-semibold flex flex-wrap gap-x-4 gap-y-6 tracking-wide  items-start justify-start w-[90%] mx-auto"
+        >
           <p>
             My journey into the world of Web3 and blockchain began early in my
             academic career, starting from my freshman year at{" "}
@@ -95,6 +159,7 @@ export const Blockchain = () => {
             contracts and exploring various aspects of decentralized technology.
           </p>
 
+          {/* OLD (had the "top 1%" claim):
           <p>
             In addition to online learning, I also took a specialized course in
             Blockchain at my university, further solidifying my understanding of
@@ -104,6 +169,23 @@ export const Blockchain = () => {
             dedication has enabled me to contribute to a range of projects, each
             one expanding my expertise and deepening my passion for Web3
             development.
+          </p>
+          */}
+          <p>
+            In addition to online learning, I also took a specialized course in
+            Blockchain &amp; Cryptocurrencies at my university, further
+            solidifying my understanding of the technology. Balancing it with
+            my academics, where I made the Vice Chancellor&apos;s and
+            Dean&apos;s List in 8 of 12 semesters, I stayed committed to
+            mastering blockchain. That dedication has enabled me to contribute
+            to a range of projects, each one expanding my expertise and
+            deepening my passion for Web3 development.
+          </p>
+
+          <p>
+            Today I&apos;m a <b>Certified Blockchain Expert</b>, and
+            decentralized technology is at the center of my work as a{" "}
+            <b>Research Assistant at BRAC University</b>.
           </p>
 
           <p>
@@ -116,7 +198,8 @@ export const Blockchain = () => {
       <ModalFooter className="gap-4">
         <a
           href="/contacts"
-          className="bg-black text-white dark:bg-white dark:text-black text-sm px-4 py-1 rounded-md border border-black w-28"
+          // className="bg-black text-white dark:bg-white dark:text-black text-sm px-4 py-1 rounded-md border border-black w-28"
+          className="text-center text-sm font-bold px-5 py-2 rounded-xl whitespace-nowrap bg-[#E5E5E5] text-black border border-[#E5E5E5] transition-all duration-300 hover:shadow-[0_0_20px_rgba(229,229,229,0.3)]"
         >
           Contact Me
         </a>
@@ -129,7 +212,10 @@ export const Seo = () => {
   return (
     <ModalBody>
       <ModalContent>
-        <h4 className="text-lg md:text-2xl  font-extrabold text-center mb-8">
+        <h4
+          // className="text-lg md:text-2xl  font-extrabold text-center mb-8"
+          className="font-playfair text-2xl md:text-4xl text-[#E5E5E5] text-center mb-4"
+        >
           Mastering SEO: A Journey of Strategic Growth
         </h4>
 
@@ -139,10 +225,14 @@ export const Seo = () => {
             alt="SEO"
             width="900"
             height="1200"
-            className="rounded-lg h-fit w-[90%] object-cover flex-shrink-0"
+            // className="rounded-lg h-fit w-[90%] object-cover flex-shrink-0"
+            className="rounded-xl h-fit w-[90%] object-cover flex-shrink-0 border border-[#E5E5E5]/10 opacity-[0.85] brightness-90 transition-all duration-500 hover:opacity-100 hover:brightness-100"
           />
         </div>
-        <div className="py-10 text-justify leading-5 text-pretty text-sm flex flex-wrap gap-x-4 gap-y-6 tracking-wide  items-start justify-start w-[90%] mx-auto">
+        <div
+          // className="py-10 text-justify leading-5 text-pretty text-sm flex flex-wrap gap-x-4 gap-y-6 tracking-wide  items-start justify-start w-[90%] mx-auto"
+          className="py-10 text-left leading-7 text-pretty text-sm text-[#A3A3A3] [&_b]:text-[#E5E5E5] [&_b]:font-semibold flex flex-wrap gap-x-4 gap-y-6 tracking-wide  items-start justify-start w-[90%] mx-auto"
+        >
           <p>
             I first ventured into the world of{" "}
             <b>Search Engine Optimization (SEO)</b> back in December 2021,
@@ -166,7 +256,8 @@ export const Seo = () => {
       <ModalFooter className="gap-4">
         <a
           href="/contacts"
-          className="bg-black text-white dark:bg-white dark:text-black text-sm px-4 py-1 rounded-md border border-black w-28"
+          // className="bg-black text-white dark:bg-white dark:text-black text-sm px-4 py-1 rounded-md border border-black w-28"
+          className="text-center text-sm font-bold px-5 py-2 rounded-xl whitespace-nowrap bg-[#E5E5E5] text-black border border-[#E5E5E5] transition-all duration-300 hover:shadow-[0_0_20px_rgba(229,229,229,0.3)]"
         >
           Contact Me
         </a>
@@ -179,10 +270,16 @@ export const Webdev = () => {
   return (
     <ModalBody>
       <ModalContent>
-        <h4 className="text-lg md:text-2xl  font-extrabold text-center mb-8">
+        <h4
+          // className="text-lg md:text-2xl  font-extrabold text-center mb-8"
+          className="font-playfair text-2xl md:text-4xl text-[#E5E5E5] text-center mb-4"
+        >
           Building the Web: My Development Journey
         </h4>
-        <h6 className="text-lg md:text-1xl  font-extrabold text-center mb-8">
+        <h6
+          // className="text-lg md:text-1xl  font-extrabold text-center mb-8"
+          className="text-sm md:text-base uppercase tracking-[0.2em] text-[#A3A3A3] text-center mb-8"
+        >
           From Smart Contracts to Full-Stack Expertise
         </h6>
         <div className="flex justify-center ">
@@ -191,10 +288,14 @@ export const Webdev = () => {
             alt="Web Development"
             width="900"
             height="1200"
-            className="rounded-lg h-fit w-[90%] object-cover flex-shrink-0"
+            // className="rounded-lg h-fit w-[90%] object-cover flex-shrink-0"
+            className="rounded-xl h-fit w-[90%] object-cover flex-shrink-0 border border-[#E5E5E5]/10 opacity-[0.85] brightness-90 transition-all duration-500 hover:opacity-100 hover:brightness-100"
           />
         </div>
-        <div className="py-10 text-justify leading-5 text-pretty text-sm flex flex-wrap gap-x-4 gap-y-6 tracking-wide  items-start justify-start w-[90%] mx-auto">
+        <div
+          // className="py-10 text-justify leading-5 text-pretty text-sm flex flex-wrap gap-x-4 gap-y-6 tracking-wide  items-start justify-start w-[90%] mx-auto"
+          className="py-10 text-left leading-7 text-pretty text-sm text-[#A3A3A3] [&_b]:text-[#E5E5E5] [&_b]:font-semibold flex flex-wrap gap-x-4 gap-y-6 tracking-wide  items-start justify-start w-[90%] mx-auto"
+        >
           <p>
             My web development journey began out of necessity when I realized I
             needed a platform to bring my smart contracts to life, essentially
@@ -237,7 +338,8 @@ export const Webdev = () => {
       <ModalFooter className="gap-4">
         <a
           href="/contacts"
-          className="bg-black text-white dark:bg-white dark:text-black text-sm px-4 py-1 rounded-md border border-black w-28"
+          // className="bg-black text-white dark:bg-white dark:text-black text-sm px-4 py-1 rounded-md border border-black w-28"
+          className="text-center text-sm font-bold px-5 py-2 rounded-xl whitespace-nowrap bg-[#E5E5E5] text-black border border-[#E5E5E5] transition-all duration-300 hover:shadow-[0_0_20px_rgba(229,229,229,0.3)]"
         >
           Contact Me
         </a>
@@ -250,11 +352,23 @@ export const Workexp = () => {
   return (
     <ModalBody>
       <ModalContent>
-        <h4 className="text-lg md:text-2xl  font-extrabold text-center mb-8">
+        <h4
+          // className="text-lg md:text-2xl  font-extrabold text-center mb-8"
+          className="font-playfair text-2xl md:text-4xl text-[#E5E5E5] text-center mb-4"
+        >
           Professional Experience
         </h4>
-        <h6 className="text-lg md:text-1xl  font-extrabold text-center mb-8">
+        {/* <h6
+   // className="text-lg md:text-1xl  font-extrabold text-center mb-8"
+   className="text-sm md:text-base uppercase tracking-[0.2em] text-[#A3A3A3] text-center mb-8"
+ >
           Work life balance{" "}
+        </h6> */}
+        <h6
+          // className="text-lg md:text-1xl  font-extrabold text-center mb-8"
+          className="text-sm md:text-base uppercase tracking-[0.2em] text-[#A3A3A3] text-center mb-8"
+        >
+          Research Assistant · BRAC University
         </h6>
         <div className="flex justify-center ">
           <Image
@@ -262,10 +376,47 @@ export const Workexp = () => {
             alt="Work Experience"
             width="900"
             height="1200"
-            className="rounded-lg h-fit w-[90%] object-cover flex-shrink-0"
+            // className="rounded-lg h-fit w-[90%] object-cover flex-shrink-0"
+            className="rounded-xl h-fit w-[90%] object-cover flex-shrink-0 border border-[#E5E5E5]/10 opacity-[0.85] brightness-90 transition-all duration-500 hover:opacity-100 hover:brightness-100"
           />
         </div>
-        <div className="py-10 text-justify leading-5 text-pretty text-sm flex flex-wrap gap-x-4 gap-y-6 tracking-wide  items-start justify-start w-[90%] mx-auto">
+        <div
+          // className="py-10 text-justify leading-5 text-pretty text-sm flex flex-wrap gap-x-4 gap-y-6 tracking-wide  items-start justify-start w-[90%] mx-auto"
+          className="py-10 text-left leading-7 text-pretty text-sm text-[#A3A3A3] [&_b]:text-[#E5E5E5] [&_b]:font-semibold flex flex-wrap gap-x-4 gap-y-6 tracking-wide  items-start justify-start w-[90%] mx-auto"
+        >
+          <div className="w-full flex flex-wrap gap-2 justify-center">
+            <span className="px-3 py-1 rounded-full bg-[#E5E5E5]/10 border border-[#E5E5E5]/20 text-[#E5E5E5] text-xs">
+              Full-time
+            </span>
+            <span className="px-3 py-1 rounded-full bg-[#E5E5E5]/10 border border-[#E5E5E5]/20 text-[#E5E5E5] text-xs">
+              Sep 2026 – Present
+            </span>
+            <span className="px-3 py-1 rounded-full bg-[#E5E5E5]/10 border border-[#E5E5E5]/20 text-[#E5E5E5] text-xs">
+              Dhaka · On-site
+            </span>
+          </div>
+
+          <p>
+            I work as a <b>Research Assistant</b> at <b>BRAC University</b>,
+            my first full-time role. My research focuses on digital trust
+            through <b>Self-Sovereign Identity (SSI)</b> and{" "}
+            <b>Decentralized Identity (DID)</b>.
+          </p>
+
+          <ul className="w-full list-disc pl-5 space-y-2">
+            <li>Designing and implementing research systems</li>
+            <li>Running technical evaluations</li>
+            <li>Conducting in-depth literature reviews</li>
+            <li>Preparing research papers for top-tier conferences</li>
+          </ul>
+
+          <p>
+            I approach research the same way I approach my projects: with a
+            perfectionist mindset, diving deep into complex problems until I
+            can turn them into practical, working systems.
+          </p>
+
+          {/* ---- OLD WORK EXPERIENCE TEXT ("fresher") ----
           <p>
             Though I’m a fresher in the professional world, my journey in tech
             has been anything but ordinary. I’ve spent years honing my craft
@@ -295,12 +446,14 @@ export const Workexp = () => {
             to take on new challenges, grow professionally, and help drive
             success through creativity and hard work.
           </p>
+          ---- END OLD WORK EXPERIENCE TEXT ---- */}
         </div>
       </ModalContent>
       <ModalFooter className="gap-4">
         <a
           href="/contacts"
-          className="bg-black text-white dark:bg-white dark:text-black text-sm px-4 py-1 rounded-md border border-black w-28"
+          // className="bg-black text-white dark:bg-white dark:text-black text-sm px-4 py-1 rounded-md border border-black w-28"
+          className="text-center text-sm font-bold px-5 py-2 rounded-xl whitespace-nowrap bg-[#E5E5E5] text-black border border-[#E5E5E5] transition-all duration-300 hover:shadow-[0_0_20px_rgba(229,229,229,0.3)]"
         >
           Contact Me
         </a>

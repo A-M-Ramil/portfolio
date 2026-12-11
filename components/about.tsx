@@ -166,7 +166,8 @@ const SkeletonFour = () => {
           Hmmm... A Researcher
         </p>
         <p className="border border-primary font-semibold  bg-red-900/20 text-primary text-xs rounded-full px-2 py-0.5 mt-4">
-          Delusional
+          {/* Delusional */}
+          Official now
         </p>
       </motion.div>
       <motion.div className="h-full relative  z-1 w-1/3 rounded-2xl  p-4 bg-black border-[#1f1f1f] border flex flex-col items-center justify-center">

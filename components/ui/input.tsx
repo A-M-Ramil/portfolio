@@ -2,21 +2,20 @@
 import * as React from "react";
 import { cn } from "@/utils/cn";
 import { useMotionTemplate, useMotionValue, motion } from "framer-motion";
- 
-export interface InputProps
-  extends React.InputHTMLAttributes<HTMLInputElement> {}
- 
+
+export interface InputProps extends React.InputHTMLAttributes<HTMLInputElement> {}
+
 const Input = React.forwardRef<HTMLInputElement, InputProps>(
   ({ className, type, ...props }, ref) => {
     const radius = 100; // change this to increase the rdaius of the hover effect
     const [visible, setVisible] = React.useState(false);
- 
+
     let mouseX = useMotionValue(0);
     let mouseY = useMotionValue(0);
- 
+
     function handleMouseMove({ currentTarget, clientX, clientY }: any) {
       let { left, top } = currentTarget.getBoundingClientRect();
- 
+
       mouseX.set(clientX - left);
       mouseY.set(clientY - top);
     }
@@ -26,7 +25,7 @@ const Input = React.forwardRef<HTMLInputElement, InputProps>(
           background: useMotionTemplate`
         radial-gradient(
           ${visible ? radius + "px" : "0px"} circle at ${mouseX}px ${mouseY}px,
-          var(--primary),
+          var(--white),
           transparent 100%
         )
       `,
@@ -39,22 +38,22 @@ const Input = React.forwardRef<HTMLInputElement, InputProps>(
         <input
           type={type}
           className={cn(
-            `flex h-10 w-full border-none bg-60 text-darker  rounded-md px-3 py-2 text-sm  file:border-0 file:bg-transparent 
-          file:text-sm file:font-medium placeholder-darker/[0.9] 
-          focus-visible:outline-none focus-visible:ring-[2px]  focus-visible:ring-primary
+            `flex h-10 w-full bg-[#000] text-[#7e7e7e]  rounded-md px-3 py-2 text-sm  file:border-0 file:bg-transparent 
+          file:text-sm file:font-medium placeholder-[#7e7e7e] 
+          focus-visible:outline-none focus-visible:ring-[2px]  focus-visible:ring-white
            disabled:cursor-not-allowed disabled:opacity-50
-         shadow-[0px_0px_1px_1px_var(--60)]
+         shadow-[0px_0px_1px_1px_var(--)]
            group-hover/input:shadow-none transition duration-400
            `,
-            className
+            className,
           )}
           ref={ref}
           {...props}
         />
       </motion.div>
     );
-  }
+  },
 );
 Input.displayName = "Input";
- 
+
 export { Input };

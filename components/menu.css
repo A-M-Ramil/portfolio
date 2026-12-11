@@ -34,7 +34,8 @@
   padding: 2em;
   display: flex;
   z-index: 9999;
-  background: #1c1c1c;
+  /* background: #1c1c1c; */
+  background: #000000;
   clip-path: polygon(0% 0%, 100% 0%, 100% 0%, 0% 0%);
 }
 

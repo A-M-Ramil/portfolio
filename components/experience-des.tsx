@@ -16,11 +16,36 @@ export const HoverImageExperiences = () => {
   return (
     <section className="  p-4 md:p-8">
       <div className="mx-auto max-w-5xl">
+        {/* Work Experience + Education moved to the top (current role first).
+            Their old positions further down are commented out. */}
+        <Modal>
+          <ModalTrigger>
+            <Experience
+              heading="Work Experience"
+              subheading="Research Assistant @ BRAC University"
+              imgSrc="/experience/12.png"
+            />
+          </ModalTrigger>
+          <Workexp />
+        </Modal>
+
+        <Modal>
+          <ModalTrigger>
+            <Experience
+              heading="Education"
+              subheading="BSc in CSE, BRAC University"
+              imgSrc="/experience/13.png"
+            />
+          </ModalTrigger>
+          <Education />
+        </Modal>
+
         <Modal>
           <ModalTrigger>
             <Experience
               heading="BlockChain"
-              subheading="Why it is passion"
+              // subheading="Why it is passion"
+              subheading="Why it's my passion"
               imgSrc="/experience/9.png"
             />
           </ModalTrigger>
@@ -48,6 +73,7 @@ export const HoverImageExperiences = () => {
           </ModalTrigger>
           <Webdev />
         </Modal>
+        {/* Old positions (moved to the top):
         <Modal>
           <ModalTrigger>
             <Experience
@@ -69,6 +95,7 @@ export const HoverImageExperiences = () => {
           </ModalTrigger>
           <Education />
         </Modal>
+        */}
       </div>
     </section>
   );
@@ -116,7 +143,8 @@ const Experience = ({ heading, imgSrc, subheading }: ExperienceProps) => {
       onMouseMove={handleMouseMove}
       initial="initial"
       whileHover="whileHover"
-      className="group relative flex items-center justify-between border-b-2 border-darker/[0.7] py-4 transition-colors duration-500 hover:border-black md:py-8"
+      // className="group relative flex items-center justify-between border-b-2 border-darker/[0.7] py-4 transition-colors duration-500 hover:border-black md:py-8"
+      className="group relative flex items-center justify-between border-b border-[#E5E5E5]/15 py-4 transition-colors duration-500 hover:border-[#E5E5E5]/60 md:py-8"
     >
       <div>
         <motion.span
@@ -129,7 +157,8 @@ const Experience = ({ heading, imgSrc, subheading }: ExperienceProps) => {
             staggerChildren: 0.075,
             delayChildren: 0.25,
           }}
-          className="relative  block text-4xl font-bold text-darker/[0.7] transition-colors duration-500 group-hover:text-black md:text-6xl"
+          // className="relative  block text-4xl font-bold text-darker/[0.7] transition-colors duration-500 group-hover:text-black md:text-6xl"
+          className="relative block text-left font-playfair text-4xl text-[#E5E5E5]/50 transition-colors duration-500 group-hover:text-white md:text-6xl"
         >
           {heading.split("").map((l, i) => (
             <motion.span
@@ -145,7 +174,10 @@ const Experience = ({ heading, imgSrc, subheading }: ExperienceProps) => {
             </motion.span>
           ))}
         </motion.span>
-        <span className="  mt-2 block text-base text-5 transition-colors duration-500 group-hover:text-black"></span>
+        {/* <span className="  mt-2 block text-base text-5 transition-colors duration-500 group-hover:text-black"></span> */}
+        <span className="mt-2 block text-left text-sm md:text-base text-[#A3A3A3]/50 transition-colors duration-500 group-hover:text-[#A3A3A3]">
+          {subheading}
+        </span>
       </div>
 
       <motion.img
@@ -179,7 +211,8 @@ const Experience = ({ heading, imgSrc, subheading }: ExperienceProps) => {
         transition={{ type: "spring" }}
         className="relative z-10 p-4"
       >
-        <FiArrowRight className="text-5xl text-black" />
+        {/* <FiArrowRight className="text-5xl text-black" /> */}
+        <FiArrowRight className="text-5xl text-[#E5E5E5]" />
       </motion.div>
     </motion.a>
   );

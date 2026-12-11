@@ -41,12 +41,14 @@ export const MaskContainer = ({
     <motion.div
       ref={containerRef}
       className={cn("h-screen relative", className)}
-      animate={{
-        backgroundColor: isHovered ? "var(--black)" : "",
-      }}
+      // Turned the whole block solid black on hover, which clashed with the grey modal gradient:
+      // animate={{
+      //   backgroundColor: isHovered ? "var(--black)" : "",
+      // }}
     >
       <motion.div
-        className="w-full mt-2 rounded-xl h-full flex items-center justify-center text-6xl absolute bg-black bg-grid-white/[0.2] text-white [mask-image:url(/mask.svg)] [mask-size:40px] [mask-repeat:no-repeat]"
+        // className="w-full mt-2 rounded-xl h-full flex items-center justify-center text-6xl absolute bg-black bg-grid-white/[0.2] text-white [mask-image:url(/mask.svg)] [mask-size:40px] [mask-repeat:no-repeat]"
+        className="w-full mt-2 rounded-xl h-full flex items-center justify-center text-6xl absolute bg-[#111111] bg-grid-white/[0.06] text-white [mask-image:url(/mask.svg)] [mask-size:40px] [mask-repeat:no-repeat]"
         animate={{
           maskPosition: `${mousePosition.x - maskSize / 2}px ${
             mousePosition.y - maskSize / 2
@@ -57,7 +59,7 @@ export const MaskContainer = ({
           duration: 0,
         }}
       >
-        <div className="absolute inset-0 bg-black h-full w-full z-0 opacity-50" />
+        {/* <div className="absolute inset-0 bg-black h-full w-full z-0 opacity-50" /> */}
         <div
           onMouseEnter={() => {
             setIsHovered(true);

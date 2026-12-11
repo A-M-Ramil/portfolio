@@ -33,8 +33,9 @@ export default function Landing() {
       <section ref={refA} className="h-[29vh] snap-center ">
         <div className="flex items-end md:justify-center h-[29vh]">
           <div
+            // old: className="font-playfair text-[29vw] tracking-[-.6rem] min-[460px]:text-[27vw] lg:tracking-tighter min-[520px]:text-[23vw] sm:text-[19vw] md:text-[16.5vw] lg:text-[11vw] 2xl:text-[14vw] leading-none text-white"
             className=" font-playfair text-[29vw] tracking-[-.6rem]  min-[460px]:text-[27vw] lg:tracking-tighter min-[520px]:text-[23vw] sm:text-[19vw] 
-        md:text-[16.5vw]  lg:text-[11vw]     2xl:text-[14vw] leading-none  text-white"
+        md:text-[16.5vw]  lg:text-[min(11vw,22vh)] leading-none  text-white"
           >
             <KineticText text="munim ramil" />
           </div>
@@ -56,8 +57,10 @@ export default function Landing() {
 
       <section className=" h-[32vh] overflow-hidden">
         <div
-          className=" text-[26vw]  tracking-[-.6rem] min-[460px]:text-[27vw] min-[520px]:text-[23vw] sm:text-[19vw] 
-        md:text-[16.5vw] font-playfair md:leading-[8rem] lg:text-[12vw] lg:leading-[9rem] xl:leading-[13rem] 2xl:text-[14vw] min-[1900px]:leading-none  md:flex md:justify-center   font-extrabold mx-auto text-white "
+          // old: className="text-[26vw] tracking-[-.6rem] min-[460px]:text-[27vw] min-[520px]:text-[23vw] sm:text-[19vw] md:text-[16.5vw] font-playfair md:leading-[8rem] lg:text-[12vw] lg:leading-[9rem] xl:leading-[13rem] 2xl:text-[14vw] min-[1900px]:leading-none md:flex md:justify-center font-extrabold mx-auto text-white"
+          // same size formula as "munim ramil" above, so both scale together
+          className=" text-[26vw]  tracking-[-.6rem] min-[460px]:text-[27vw] min-[520px]:text-[23vw] sm:text-[19vw]
+        md:text-[16.5vw] font-playfair md:leading-[8rem] lg:text-[min(11vw,22vh)] lg:leading-none  md:flex md:justify-center   font-extrabold mx-auto text-white "
         >
           <MorphingText texts={words} />
         </div>

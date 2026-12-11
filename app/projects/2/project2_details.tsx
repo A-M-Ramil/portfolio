@@ -33,76 +33,67 @@ const PhaseCard = ({
 }: PhaseCardProps) => {
   const colorConfig = {
     1: {
-      primary: "#212100",
-      secondary: "#c5c69b",
-      background: "rgba(33, 33, 0, 0.1)",
-      border: "rgba(197, 198, 155, 0.3)",
-      gradient: "from-[#212100]/20 to-transparent",
+      primary: "#E5E5E5",
+      secondary: "#A3A3A3",
+      background: "rgba(229, 229, 229, 0.1)",
+      border: "rgba(229, 229, 229, 0.3)",
+      gradient: "from-[#E5E5E5]/20 to-transparent",
     },
     2: {
-      primary: "#212100",
-      secondary: "#c5c69b",
-      background: "rgba(33, 33, 0, 0.08)",
-      border: "rgba(197, 198, 155, 0.25)",
-      gradient: "from-[#212100]/15 to-transparent",
+      primary: "#E5E5E5",
+      secondary: "#A3A3A3",
+      background: "rgba(229, 229, 229, 0.08)",
+      border: "rgba(229, 229, 229, 0.25)",
+      gradient: "from-[#E5E5E5]/15 to-transparent",
     },
     3: {
-      primary: "#212100",
-      secondary: "#c5c69b",
-      background: "rgba(33, 33, 0, 0.06)",
-      border: "rgba(197, 198, 155, 0.2)",
-      gradient: "from-[#212100]/10 to-transparent",
+      primary: "#E5E5E5",
+      secondary: "#A3A3A3",
+      background: "rgba(229, 229, 229, 0.06)",
+      border: "rgba(229, 229, 229, 0.2)",
+      gradient: "from-[#E5E5E5]/10 to-transparent",
     },
     4: {
-      primary: "#212100",
-      secondary: "#c5c69b",
-      background: "rgba(33, 33, 0, 0.04)",
-      border: "rgba(197, 198, 155, 0.15)",
-      gradient: "from-[#212100]/5 to-transparent",
+      primary: "#E5E5E5",
+      secondary: "#A3A3A3",
+      background: "rgba(229, 229, 229, 0.04)",
+      border: "rgba(229, 229, 229, 0.15)",
+      gradient: "from-[#E5E5E5]/5 to-transparent",
     },
     5: {
-      primary: "#212100",
-      secondary: "#c5c69b",
-      background: "rgba(33, 33, 0, 0.02)",
-      border: "rgba(197, 198, 155, 0.1)",
-      gradient: "from-[#212100]/3 to-transparent",
+      primary: "#E5E5E5",
+      secondary: "#A3A3A3",
+      background: "rgba(229, 229, 229, 0.02)",
+      border: "rgba(229, 229, 229, 0.1)",
+      gradient: "from-[#E5E5E5]/3 to-transparent",
     },
   };
-
   const colors = colorConfig[colorVariation] || colorConfig[1];
 
   return (
     <div className="group relative">
       <div
-        className={`absolute -inset-4 bg-gradient-to-r ${colors.gradient} dark:from-[#212100]/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300`}
+        className={`absolute -inset-4 bg-gradient-to-r ${colors.gradient} rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl`}
       ></div>
-      <div
-        className={`relative bg-1 dark:bg-[#212100] rounded-2xl p-7 border-2 border-[#c5c69b] dark:border-[#c5c69b]/30 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1`}
-      >
+      <div className="relative bg-black/40 backdrop-blur-md rounded-2xl p-7 border border-[#E5E5E5]/20 shadow-lg hover:shadow-2xl hover:border-[#E5E5E5]/40 transition-all duration-300 transform hover:-translate-y-1">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
           <div className="flex items-center gap-4">
             <div className="relative">
-              <div className="w-12 h-12 rounded-xl bg-[#212100] dark:bg-[#c5c69b] flex items-center justify-center shadow-lg">
-                <span className="text-[#FEFFD2] dark:text-[#212100] font-bold text-lg">
+              <div className="w-12 h-12 rounded-xl bg-[#E5E5E5] flex items-center justify-center shadow-lg">
+                <span className="text-black font-bold text-lg">
                   {phaseNumber}
                 </span>
               </div>
-              <div className="absolute -bottom-2 -right-2 w-6 h-6 bg-[#c5c69b] dark:bg-[#212100] rounded-full flex items-center justify-center">
-                <div className="w-2 h-2 bg-[#212100] dark:bg-[#c5c69b] rounded-full"></div>
+              <div className="absolute -bottom-2 -right-2 w-6 h-6 bg-[#A3A3A3] rounded-full flex items-center justify-center border-2 border-black">
+                <div className="w-2 h-2 bg-black rounded-full"></div>
               </div>
             </div>
             <div>
-              <h3 className="text-xl font-bold text-[#212100] dark:text-[#FEFFD2]">
-                {title}
-              </h3>
-              <p className="text-[#212100]/80 dark:text-[#c5c69b] font-semibold">
-                {timeframe}
-              </p>
+              <h3 className="text-xl font-bold text-[#E5E5E5]">{title}</h3>
+              <p className="text-[#A3A3A3] font-semibold">{timeframe}</p>
             </div>
           </div>
-          <div
-            className={`px-4 py-2 bg-20 dark:bg-[#212100] text-[#212100] dark:text-[#c5c69b] text-sm font-medium rounded-full border border-[#c5c69b] dark:border-[#c5c69b]/30`}
-          >
+          <div className="px-4 py-2 bg-[#E5E5E5]/10 text-[#E5E5E5] text-sm font-medium rounded-full border border-[#E5E5E5]/20">
             {tag}
           </div>
         </div>
@@ -110,14 +101,12 @@ const PhaseCard = ({
           {features.map((feature, index) => (
             <div
               key={index}
-              className={`bg-60 dark:bg-[#212100]/80 rounded-xl p-4 border border-20 dark:border-[#c5c69b]/20`}
+              className="bg-[#E5E5E5]/5 rounded-xl p-4 border border-[#E5E5E5]/10 hover:bg-[#E5E5E5]/10 transition-colors"
             >
-              <h4 className="font-semibold text-[#212100] dark:text-[#c5c69b] mb-2">
+              <h4 className="font-semibold text-[#E5E5E5] mb-2">
                 {feature.title}
               </h4>
-              <p className="text-[#212100]/70 dark:text-[#c5c69b]/80 text-sm">
-                {feature.description}
-              </p>
+              <p className="text-[#A3A3A3] text-sm">{feature.description}</p>
             </div>
           ))}
         </div>
@@ -307,21 +296,19 @@ export default function Project1Timeline() {
       title: "Project Overview",
       content: (
         <div className="space-y-10">
-          <div className="relative overflow-hidden rounded-3xl bg-1 p-8 md:p-10 border-2 border-20">
+          <div className="relative overflow-hidden rounded-3xl bg-black/40 backdrop-blur-md p-8 md:p-10 border border-[#E5E5E5]/20 shadow-2xl">
             <div className="relative z-10">
-              <div className="inline-flex items-center gap-2 mb-6 px-4 py-2 bg-20 dark:bg-[#212100]/80 rounded-full border border-[#c5c69b] dark:border-[#c5c69b]/30">
-                <div className="w-2 h-2 rounded-full bg-[#212100] dark:bg-[#c5c69b] "></div>
-                <span className="text-sm font-medium text-[#212100] dark:text-[#c5c69b]">
+              <div className="inline-flex items-center gap-2 mb-6 px-4 py-2 bg-[#E5E5E5]/10 rounded-full border border-[#E5E5E5]/20">
+                <div className="w-2 h-2 rounded-full bg-[#E5E5E5]"></div>
+                <span className="text-sm font-medium text-[#E5E5E5]">
                   CSE470: Software Engineering Project
                 </span>
               </div>
-              <h1 className="text-3xl md:text-4xl font-bold text-[#212100] dark:text-[#FEFFD2] mb-6 leading-tight">
+              <h1 className="text-3xl md:text-4xl font-bold text-[#E5E5E5] mb-6 leading-tight">
                 Decentralizing the Future of Funding:{" "}
-                <span className="text-[#212100] dark:text-[#c5c69b]">
-                  CrowdEther
-                </span>{" "}
+                <span className="text-white">CrowdEther</span>
               </h1>
-              <p className="text-lg text-[#212100]/80 dark:text-[#c5c69b] leading-relaxed max-w-3xl mb-8">
+              <p className="text-lg text-[#A3A3A3] leading-relaxed max-w-3xl mb-8">
                 CrowdEther is a blockchain-based crowdfunding platform designed
                 to make fundraising more secure, accessible, and transparent
                 globally. Developed as a capstone for CSE470, it eliminates
@@ -336,7 +323,7 @@ export default function Project1Timeline() {
                   href="https://crowd-ether-c.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3 bg-[#212100] dark:bg-[#c5c69b] text-[#FEFFD2] dark:text-[#212100] font-bold rounded-xl transition-all duration-300 hover:shadow-lg hover:-translate-y-1"
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-[#E5E5E5] text-black font-bold rounded-xl transition-all duration-300 hover:shadow-[0_0_20px_rgba(229,229,229,0.3)] hover:-translate-y-1"
                 >
                   Visit Live Site
                   <svg
@@ -358,7 +345,7 @@ export default function Project1Timeline() {
                   href="https://github.com/A-M-Ramil/CrowdEther"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3 bg-transparent text-[#212100] dark:text-[#c5c69b] font-bold rounded-xl border-2 border-[#212100] dark:border-[#c5c69b] transition-all duration-300 hover:bg-[#212100]/5 dark:hover:bg-[#c5c69b]/10"
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-transparent text-[#E5E5E5] font-bold rounded-xl border-2 border-[#E5E5E5]/30 transition-all duration-300 hover:bg-[#E5E5E5]/10 hover:border-[#E5E5E5]"
                 >
                   Source Code
                   <svg
@@ -392,24 +379,24 @@ export default function Project1Timeline() {
             ))}
           </div>
 
-          <div className="relative overflow-hidden rounded-2xl bg-1 dark:bg-[#212100]/80 p-8 border-2 border-20 shadow-lg">
+          <div className="relative overflow-hidden rounded-2xl bg-black/40 backdrop-blur-md p-8 border border-[#E5E5E5]/20 shadow-lg">
             <div className="relative z-10">
               <div className="flex xl:flex-col md:flex-row md:items-start justify-between gap-6 mb-8">
                 <div className="flex-1">
-                  <h3 className="text-2xl font-bold text-[#212100] dark:text-[#FEFFD2] mb-3">
+                  <h3 className="text-2xl font-bold text-[#E5E5E5] mb-3">
                     Final Outcome: A Trustless Ecosystem
                   </h3>
-                  <p className="text-[#212100]/70 dark:text-[#c5c69b] text-lg">
+                  <p className="text-[#A3A3A3] text-lg">
                     The platform successfully replaced traditional centralized
                     banking with immutable EVM smart contracts, lowering
                     administrative costs and increasing donor confidence.
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-3">
-                  <div className="px-4 py-2 bg-[#FEFFD2] dark:bg-[#212100] text-[#212100] dark:text-[#c5c69b] font-semibold rounded-lg border border-[#c5c69b] dark:border-[#c5c69b]/30">
+                  <div className="px-4 py-2 bg-[#E5E5E5]/10 text-[#E5E5E5] font-semibold rounded-lg border border-[#E5E5E5]/20">
                     Smart Contracts
                   </div>
-                  <div className="px-4 py-2 bg-[#FEFFD2] dark:bg-[#212100] text-[#212100] dark:text-[#c5c69b] font-semibold rounded-lg border border-[#c5c69b] dark:border-[#c5c69b]/30">
+                  <div className="px-4 py-2 bg-[#E5E5E5]/10 text-[#E5E5E5] font-semibold rounded-lg border border-[#E5E5E5]/20">
                     ERC721 Tokens
                   </div>
                 </div>
@@ -420,7 +407,7 @@ export default function Project1Timeline() {
       ),
     },
     {
-      title: "Tech_Stack",
+      title: "Tech Stack",
       content: (
         <div className="flex h-fit flex-row mb-10 w-full">
           <AnimatedTooltip items={items} />
@@ -431,27 +418,27 @@ export default function Project1Timeline() {
       title: "Architecture & Design",
       content: (
         <div className="space-y-8">
-          <p className="text-lg text-[#212100]/80 dark:text-[#c5c69b] leading-relaxed max-w-3xl">
+          <p className="text-lg text-[#A3A3A3] leading-relaxed max-w-3xl">
             CrowdEther leverages Ethereum Virtual Machine (EVM) compatibility to
             ensure all data is tamper-proof and fully transparent to the public.
           </p>
           <div className="grid md:grid-cols-2 gap-6">
-            <div className="relative overflow-hidden rounded-2xl bg-1 dark:bg-[#212100]/80 p-6 border-2 border-20 dark:border-[#c5c69b]/30 shadow-sm transition-all hover:shadow-md">
-              <h4 className="text-xl font-bold text-[#212100] dark:text-[#FEFFD2] mb-3">
+            <div className="relative overflow-hidden rounded-2xl bg-[#E5E5E5]/5 backdrop-blur-sm p-6 border border-[#E5E5E5]/10 shadow-sm transition-all hover:border-[#E5E5E5]/30 hover:shadow-md">
+              <h4 className="text-xl font-bold text-[#E5E5E5] mb-3">
                 Web3 Authentication
               </h4>
-              <p className="text-[#212100]/80 dark:text-[#c5c69b] text-sm leading-relaxed mb-4">
+              <p className="text-[#A3A3A3] text-sm leading-relaxed mb-4">
                 Users authenticate seamlessly by connecting their Web3 wallets
-                (e.g., MetaMask). The connected wallet&aposs private key acts as
+                (e.g., MetaMask). The connected wallet&apos;s private key acts as
                 the sole authenticator, entirely removing the need for
                 traditional passwords.
               </p>
             </div>
-            <div className="relative overflow-hidden rounded-2xl bg-1 dark:bg-[#212100]/80 p-6 border-2 border-20 dark:border-[#c5c69b]/30 shadow-sm transition-all hover:shadow-md">
-              <h4 className="text-xl font-bold text-[#212100] dark:text-[#FEFFD2] mb-3">
+            <div className="relative overflow-hidden rounded-2xl bg-[#E5E5E5]/5 backdrop-blur-sm p-6 border border-[#E5E5E5]/10 shadow-sm transition-all hover:border-[#E5E5E5]/30 hover:shadow-md">
+              <h4 className="text-xl font-bold text-[#E5E5E5] mb-3">
                 Decentralized Storage
               </h4>
-              <p className="text-[#212100]/80 dark:text-[#c5c69b] text-sm leading-relaxed mb-4">
+              <p className="text-[#A3A3A3] text-sm leading-relaxed mb-4">
                 To keep the blockchain lightweight and avoid exorbitant gas
                 fees, campaign images and metadata are stored on IPFS servers
                 rather than directly on the Ethereum chain.
@@ -465,21 +452,21 @@ export default function Project1Timeline() {
       title: "Technical Deep Dive",
       content: (
         <div className="space-y-6">
-          <p className="text-lg text-[#212100]/80 dark:text-[#c5c69b] leading-relaxed max-w-3xl mb-6">
+          <p className="text-lg text-[#A3A3A3] leading-relaxed max-w-3xl mb-6">
             The core logic of CrowdEther relies heavily on custom Solidity smart
             contracts to handle complex financial operations without human
             intermediaries.
           </p>
           <div className="space-y-4">
-            <div className="bg-[#FEFFD2]/50 dark:bg-[#212100] rounded-xl p-6 border border-[#c5c69b] dark:border-[#c5c69b]/30 flex flex-col md:flex-row gap-4 items-start">
-              <div className="w-10 h-10 rounded-lg bg-[#212100] dark:bg-[#c5c69b] flex items-center justify-center shrink-0">
-                <SiSolidity className="text-[#FEFFD2] dark:text-[#212100] text-xl" />
+            <div className="bg-[#E5E5E5]/5 backdrop-blur-sm rounded-xl p-6 border border-[#E5E5E5]/10 flex flex-col md:flex-row gap-4 items-start hover:bg-[#E5E5E5]/10 transition-colors">
+              <div className="w-10 h-10 rounded-lg bg-[#E5E5E5]/10 flex items-center justify-center shrink-0 border border-[#E5E5E5]/20">
+                <SiSolidity className="text-[#E5E5E5] text-xl" />
               </div>
               <div>
-                <h4 className="font-bold text-lg text-[#212100] dark:text-[#FEFFD2] mb-2">
+                <h4 className="font-bold text-lg text-[#E5E5E5] mb-2">
                   Automated Escrow Management
                 </h4>
-                <p className="text-[#212100]/80 dark:text-[#c5c69b] text-sm">
+                <p className="text-[#A3A3A3] text-sm">
                   Smart contracts act as an automated escrow. Funds are locked
                   securely on the blockchain and cannot be withdrawn by the
                   creator until the predefined campaign goal is reached or the
@@ -487,19 +474,19 @@ export default function Project1Timeline() {
                 </p>
               </div>
             </div>
-            <div className="bg-[#FEFFD2]/50 dark:bg-[#212100] rounded-xl p-6 border border-[#c5c69b] dark:border-[#c5c69b]/30 flex flex-col md:flex-row gap-4 items-start">
-              <div className="w-10 h-10 rounded-lg bg-[#212100] dark:bg-[#c5c69b] flex items-center justify-center shrink-0">
-                <SiEthereum className="text-[#FEFFD2] dark:text-[#212100] text-xl" />
+            <div className="bg-[#E5E5E5]/5 backdrop-blur-sm rounded-xl p-6 border border-[#E5E5E5]/10 flex flex-col md:flex-row gap-4 items-start hover:bg-[#E5E5E5]/10 transition-colors">
+              <div className="w-10 h-10 rounded-lg bg-[#E5E5E5]/10 flex items-center justify-center shrink-0 border border-[#E5E5E5]/20">
+                <SiEthereum className="text-[#E5E5E5] text-xl" />
               </div>
               <div>
-                <h4 className="font-bold text-lg text-[#212100] dark:text-[#FEFFD2] mb-2">
+                <h4 className="font-bold text-lg text-[#E5E5E5] mb-2">
                   Zero-Interference Withdrawals
                 </h4>
-                <p className="text-[#212100]/80 dark:text-[#c5c69b] text-sm">
+                <p className="text-[#A3A3A3] text-sm">
                   The withdrawal mechanism is cryptographically hardcoded so
                   that absolutely no one—not even the platform
                   administrators—can interfere with or access the raised funds
-                  once the creator&aposs wallet requests a valid withdrawal.
+                  once the creator&apos;s wallet requests a valid withdrawal.
                 </p>
               </div>
             </div>
@@ -511,21 +498,21 @@ export default function Project1Timeline() {
       title: "Key Highlights",
       content: (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="relative overflow-hidden rounded-2xl bg-1 dark:bg-[#212100]/80 p-8 border-2 border-20 dark:border-[#c5c69b]/30 shadow-lg group hover:-translate-y-1 transition-transform duration-300">
-            <h3 className="text-2xl font-bold text-[#212100] dark:text-[#FEFFD2] mb-4">
+          <div className="relative overflow-hidden rounded-2xl bg-[#E5E5E5]/5 backdrop-blur-sm p-8 border border-[#E5E5E5]/10 shadow-lg group hover:-translate-y-1 transition-transform duration-300">
+            <h3 className="text-2xl font-bold text-[#E5E5E5] mb-4">
               Real-Time Transparency
             </h3>
-            <p className="text-[#212100]/80 dark:text-[#c5c69b] mb-6">
+            <p className="text-[#A3A3A3] mb-6">
               Because the application reads directly from the blockchain state,
               the UI updates goal tracking, time left, and contribution amounts
               in absolute real-time as blocks are mined.
             </p>
           </div>
-          <div className="relative overflow-hidden rounded-2xl bg-1 dark:bg-[#212100]/80 p-8 border-2 border-20 dark:border-[#c5c69b]/30 shadow-lg group hover:-translate-y-1 transition-transform duration-300">
-            <h3 className="text-2xl font-bold text-[#212100] dark:text-[#FEFFD2] mb-4">
+          <div className="relative overflow-hidden rounded-2xl bg-[#E5E5E5]/5 backdrop-blur-sm p-8 border border-[#E5E5E5]/10 shadow-lg group hover:-translate-y-1 transition-transform duration-300">
+            <h3 className="text-2xl font-bold text-[#E5E5E5] mb-4">
               NFT Rewards System
             </h3>
-            <p className="text-[#212100]/80 dark:text-[#c5c69b] mb-6">
+            <p className="text-[#A3A3A3] mb-6">
               Campaign creators have the option to reward their top
               contributors. Images saved to the IPFS server can be minted as
               ERC721 tokens (NFTs) and distributed to supporters.
@@ -538,37 +525,37 @@ export default function Project1Timeline() {
       title: "Challenges Overcome",
       content: (
         <div className="space-y-8">
-          <p className="text-lg text-[#212100]/80 dark:text-[#c5c69b] leading-relaxed max-w-3xl">
+          <p className="text-lg text-[#A3A3A3] leading-relaxed max-w-3xl">
             Developing a decentralized financial platform introduced strict
             technical and socio-economic hurdles.
           </p>
           <div className="grid grid-cols-1 gap-4">
-            <div className="bg-[#FEFFD2]/50 dark:bg-[#212100] rounded-xl p-6 border-l-4 border-l-[#212100] dark:border-l-[#c5c69b] border-y border-r border-[#c5c69b]">
-              <h4 className="font-bold text-lg text-[#212100] dark:text-[#FEFFD2] mb-2">
+            <div className="bg-[#E5E5E5]/5 backdrop-blur-sm rounded-xl p-6 border-l-4 border-l-[#E5E5E5] border-y border-r border-[#E5E5E5]/10 hover:bg-[#E5E5E5]/10 transition-colors">
+              <h4 className="font-bold text-lg text-[#E5E5E5] mb-2">
                 Gas Price Education & Trust
               </h4>
-              <p className="text-[#212100]/80 dark:text-[#c5c69b] text-sm">
+              <p className="text-[#A3A3A3] text-sm">
                 A major socio-economic challenge was teaching users how gas
                 prices work on the EVM and why network transaction costs exist
                 alongside their standard donations.
               </p>
             </div>
-            <div className="bg-[#FEFFD2]/50 dark:bg-[#212100] rounded-xl p-6 border-l-4 border-l-[#212100] dark:border-l-[#c5c69b] border-y border-r border-[#c5c69b]">
-              <h4 className="font-bold text-lg text-[#212100] dark:text-[#FEFFD2] mb-2">
+            <div className="bg-[#E5E5E5]/5 backdrop-blur-sm rounded-xl p-6 border-l-4 border-l-[#E5E5E5] border-y border-r border-[#E5E5E5]/10 hover:bg-[#E5E5E5]/10 transition-colors">
+              <h4 className="font-bold text-lg text-[#E5E5E5] mb-2">
                 Smart Contract Vulnerabilities
               </h4>
-              <p className="text-[#212100]/80 dark:text-[#c5c69b] text-sm">
+              <p className="text-[#A3A3A3] text-sm">
                 Because smart contracts are immutable once deployed,
                 implementing rigorous security measures to encrypt data and
                 prevent hacking was critical to ensuring user funds remained
                 safe.
               </p>
             </div>
-            <div className="bg-[#FEFFD2]/50 dark:bg-[#212100] rounded-xl p-6 border-l-4 border-l-[#212100] dark:border-l-[#c5c69b] border-y border-r border-[#c5c69b]">
-              <h4 className="font-bold text-lg text-[#212100] dark:text-[#FEFFD2] mb-2">
+            <div className="bg-[#E5E5E5]/5 backdrop-blur-sm rounded-xl p-6 border-l-4 border-l-[#E5E5E5] border-y border-r border-[#E5E5E5]/10 hover:bg-[#E5E5E5]/10 transition-colors">
+              <h4 className="font-bold text-lg text-[#E5E5E5] mb-2">
                 Regulatory Adaptation
               </h4>
-              <p className="text-[#212100]/80 dark:text-[#c5c69b] text-sm">
+              <p className="text-[#A3A3A3] text-sm">
                 Addressing legal frameworks and government concerns regarding
                 the legality of digital assets and cross-border decentralized
                 fundraising required strict compliance considerations.
@@ -581,19 +568,19 @@ export default function Project1Timeline() {
     {
       title: "Conclusion",
       content: (
-        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#212100]/5 to-transparent dark:from-[#212100]/80 dark:to-[#212100]/40 p-8 md:p-12 border-2 border-20 dark:border-[#c5c69b]/30 text-center">
+        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#E5E5E5]/10 to-transparent p-8 md:p-12 border border-[#E5E5E5]/20 text-center backdrop-blur-sm">
           <div className="max-w-2xl mx-auto space-y-6">
-            <div className="w-16 h-16 mx-auto rounded-full bg-[#212100] dark:bg-[#c5c69b] flex items-center justify-center mb-6">
-              <SiEthereum className="w-8 h-8 text-[#FEFFD2] dark:text-[#212100]" />
+            <div className="w-16 h-16 mx-auto rounded-full bg-[#E5E5E5]/10 flex items-center justify-center mb-6 border border-[#E5E5E5]/20">
+              <SiEthereum className="w-8 h-8 text-[#E5E5E5]" />
             </div>
-            <h2 className="text-3xl md:text-4xl font-bold text-[#212100] dark:text-[#FEFFD2]">
+            <h2 className="text-3xl md:text-4xl font-bold text-[#E5E5E5]">
               The Lightbringer of Crowdfunding
             </h2>
-            <p className="text-lg text-[#212100]/80 dark:text-[#c5c69b] leading-relaxed">
+            <p className="text-lg text-[#A3A3A3] leading-relaxed">
               CrowdEther proves that blockchain technology can effectively
               eliminate corruption and inefficiency in the fundraising niche.
             </p>
-            <p className="text-md text-[#212100]/70 dark:text-[#c5c69b]/80">
+            <p className="text-md text-[#A3A3A3]/80">
               By shifting the power from centralized banks back to the global
               community, it fosters incredible possibilities for transparent,
               borderless contributions in the digital age.

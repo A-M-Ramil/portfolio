@@ -13,9 +13,11 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  return (
-    <html lang="en" className="!no-scrollbar ">
-      <body className={inter.className}>{children}</body>
-    </html>
-  );
+  // Only the root app/layout.tsx may render <html>/<body>. Nesting them broke
+  // in-site navigation ("Failed to execute removeChild"), so this layout now
+  // just passes the page through. Old return:
+  //     <html lang="en" className="!no-scrollbar ">
+  //       <body className={inter.className}>{children}</body>
+  //     </html>
+  return <>{children}</>;
 }

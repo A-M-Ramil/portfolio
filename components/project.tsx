@@ -38,18 +38,22 @@ const items = [
     title: "ChainProof",
     description: "Decentralized Identity Ledger",
     pic: "/project/chainproof/main.png",
-    itemlink: "/projects/2",
+    // itemlink: "/projects/2",
+    itemlink: "/projects/3",
   },
   {
     title: "Cryptix",
     description: "Decentralized E-tickeing platform.",
     pic: "/project/cryptix/main.png",
-    itemlink: "/projects/3",
-  },
-  {
-    title: "SendAi",
-    description: "Decentralized crypto exchange platform.",
-    pic: "/project/sendai/main.png",
+    // itemlink: "/projects/3",
     itemlink: "/projects/4",
   },
+  // SendAi card hidden from /projects (kept here in case it comes back)
+  // {
+  //   title: "SendAi",
+  //   description: "Decentralized crypto exchange platform.",
+  //   pic: "/project/sendai/main.png",
+  //   // itemlink: "/projects/4",
+  //   itemlink: "/projects/5",
+  // },
 ];
