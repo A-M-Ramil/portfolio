@@ -25,17 +25,28 @@ export default function Landing() {
     "G a m e r",
   ];
 
+  // Phones: the letter-spaced words have to be tiny to fit, so use plain ones there
+  const phoneWords = ["Researcher", "Developer", "Web3 Native", "Growth", "SEO", "Gamer"];
+  const [isPhone, setIsPhone] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 639px)");
+    const update = () => setIsPhone(mq.matches);
+    update();
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, []);
+
   const refA = useRef<HTMLDivElement>(null);
   const refB = useRef<HTMLDivElement>(null);
   const refC = useRef<HTMLDivElement>(null);
   return (
     <div className="snap-y mx-2 snap-mandatory   no-scrollbar">
-      <section ref={refA} className="h-[29vh] max-sm:h-[19vh] snap-center ">
-        <div className="flex items-end md:justify-center h-[29vh] max-sm:h-[19vh]">
+      <section ref={refA} className="h-[29vh] max-sm:h-[30vh] snap-center ">
+        <div className="flex items-end md:justify-center h-[29vh] max-sm:h-[30vh]">
           <div
             // old: className="font-playfair text-[29vw] tracking-[-.6rem] min-[460px]:text-[27vw] lg:tracking-tighter min-[520px]:text-[23vw] sm:text-[19vw] md:text-[16.5vw] lg:text-[11vw] 2xl:text-[14vw] leading-none text-white"
             className=" font-playfair text-[29vw] tracking-[-.6rem]  min-[460px]:text-[27vw] lg:tracking-tighter min-[520px]:text-[23vw] sm:text-[19vw] 
-        md:text-[16.5vw]  lg:text-[min(11vw,22vh)] leading-none  text-white max-sm:!text-[15.5vw] max-sm:!tracking-[-0.02em]"
+        md:text-[16.5vw]  lg:text-[min(11vw,22vh)] leading-none  text-white max-sm:!text-[29vw] max-sm:!tracking-[-0.03em] max-sm:!leading-[0.85]"
           >
             <KineticText text="munim ramil" />
           </div>
@@ -55,14 +66,14 @@ export default function Landing() {
         <Separator orientation="horizontal" />
       </section>
 
-      <section className=" h-[32vh] overflow-hidden max-sm:flex max-sm:flex-col max-sm:justify-center">
+      <section className=" h-[32vh] max-sm:h-[27vh] overflow-hidden max-sm:flex max-sm:flex-col max-sm:justify-center">
         <div
           // old: className="text-[26vw] tracking-[-.6rem] min-[460px]:text-[27vw] min-[520px]:text-[23vw] sm:text-[19vw] md:text-[16.5vw] font-playfair md:leading-[8rem] lg:text-[12vw] lg:leading-[9rem] xl:leading-[13rem] 2xl:text-[14vw] min-[1900px]:leading-none md:flex md:justify-center font-extrabold mx-auto text-white"
           // same size formula as "munim ramil" above, so both scale together
           className=" text-[26vw]  tracking-[-.6rem] min-[460px]:text-[27vw] min-[520px]:text-[23vw] sm:text-[19vw]
-        md:text-[16.5vw] font-playfair md:leading-[8rem] lg:text-[min(11vw,22vh)] lg:leading-none  md:flex md:justify-center   font-extrabold mx-auto text-white max-sm:!text-[8.5vw] max-sm:!tracking-normal max-sm:whitespace-nowrap max-sm:w-full"
+        md:text-[16.5vw] font-playfair md:leading-[8rem] lg:text-[min(11vw,22vh)] lg:leading-none  md:flex md:justify-center   font-extrabold mx-auto text-white max-sm:!text-[17.5vw] max-sm:!tracking-[-0.02em] max-sm:whitespace-nowrap max-sm:w-full"
         >
-          <MorphingText texts={words} />
+          <MorphingText texts={isPhone ? phoneWords : words} className="max-sm:h-[18vw]" />
         </div>
       </section>
     </div>

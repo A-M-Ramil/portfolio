@@ -173,7 +173,7 @@ export default function Menu() {
               return (
                 <div className="menu-link-item" key={index}>
                   <div
-                    className={`menu-link-item-holder flex items-center gap-3 md:gap-5 text-[min(14vw,8vh)] sm:text-[min(10vw,8vh)] md:text-[min(7vw,8vh)] lg:text-[min(5vw,8vh)] transition-opacity duration-300 group-hover/links:opacity-30 hover:!opacity-100 ${
+                    className={`menu-link-item-holder flex items-center gap-3 md:gap-5 text-[min(14vw,8vh)] sm:text-[min(10vw,8vh)] md:text-[min(7vw,8vh)] lg:text-[min(5vw,8vh)] max-sm:!text-[11.5vw] transition-opacity duration-300 group-hover/links:opacity-30 hover:!opacity-100 ${
                       active ? "opacity-40" : "opacity-100"
                     }`}
                     onClick={toggleMenu}
@@ -210,7 +210,8 @@ export default function Menu() {
           </p>
         </div>
         */}
-        <div className="menu-preview pointer-events-none text-[#A3A3A3] text-xs md:text-sm tracking-wide">
+        {/* hidden on phones: this column took half the overlay width and cut off "Let's talk" */}
+        <div className="menu-preview pointer-events-none text-[#A3A3A3] text-xs md:text-sm tracking-wide max-sm:!hidden">
           <p className="text-right">
             Dhaka, Bangladesh{time && ` · ${time}`}
             <br />
