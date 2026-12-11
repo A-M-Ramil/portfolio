@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 // shadcn setup (Tailwind v4 / Next 15) broke this Next 14 project: "Unknown font Geist".
 // import { Inter, Geist } from "next/font/google";
-import { Inter } from "next/font/google";
+// import { Inter } from "next/font/google";
+import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import PageLoader from "@/components/page-loader";
 import SiteCursor from "@/components/site-cursor";
@@ -10,6 +11,15 @@ import SiteCursor from "@/components/site-cursor";
 // const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 const inter = Inter({ subsets: ["latin"] });
+
+// Self-hosted by Next at build time and preloaded, so it works on every device
+// (the Google Fonts @import in globals.css only "worked" where Playfair was installed locally).
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  variable: "--font-playfair",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: "Ramil | Personal Portfolio",
@@ -30,7 +40,7 @@ export default function RootLayout({
 }>) {
   return (
     // <html lang="en" className={cn("!no-scrollbar scroll-smooth", "font-sans", geist.variable)}>
-    <html lang="en" className="!no-scrollbar scroll-smooth">
+    <html lang="en" className={`!no-scrollbar scroll-smooth ${playfair.variable}`}>
       {/* <body className={inter.className}>{children}</body> */}
       <body className={inter.className}>
         {children}

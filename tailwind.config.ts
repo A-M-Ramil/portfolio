@@ -26,7 +26,8 @@ const config: Config = {
         futura3: ["Futura-Bold"],
         futura4: ["Futura-ExtraBold"],
         futurat: ["Futura Thin"],
-        playfair: ["Playfair Display"],
+        // playfair: ["Playfair Display"],
+        playfair: ["var(--font-playfair)", "Playfair Display", "serif"],
       },
       colors: {
         primary: "#F2613F",

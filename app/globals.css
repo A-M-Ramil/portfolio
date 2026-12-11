@@ -1,6 +1,8 @@
 /* Playfair Display was only named in tailwind.config (font-playfair) but never loaded,
    so browsers without it installed fell back to a default font. */
+/* Replaced by next/font (Playfair_Display in app/layout.tsx), which is self-hosted and preloaded:
 @import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+*/
 /* shadcn setup (Tailwind v4 only) - breaks this Tailwind 3 project:
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
