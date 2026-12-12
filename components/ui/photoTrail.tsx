@@ -1,7 +1,13 @@
 "use client";
 import { useAnimate } from "framer-motion";
 // import React, { MouseEventHandler, ReactNode, useRef } from "react";
-import React, { MouseEventHandler, ReactNode, TouchEventHandler, useEffect, useRef } from "react";
+import React, {
+  MouseEventHandler,
+  ReactNode,
+  TouchEventHandler,
+  useEffect,
+  useRef,
+} from "react";
 
 import { GiBackForth } from "react-icons/gi";
 
@@ -11,7 +17,7 @@ export const Trail = () => {
       renderImageBuffer={50}
       rotationRange={25}
       images={[
-        "/about/me2.jpg",
+        "/me1.jpg",
         "/experience/9.png",
         "/experience/10.png",
         "/experience/11.png",
@@ -135,8 +141,12 @@ const MouseImageTrail = ({
     const x = t.clientX - rect.left;
     const y = t.clientY - rect.top;
     if (
-      calculateDistance(x, y, lastRenderPosition.current.x, lastRenderPosition.current.y) >=
-      renderImageBuffer
+      calculateDistance(
+        x,
+        y,
+        lastRenderPosition.current.x,
+        lastRenderPosition.current.y,
+      ) >= renderImageBuffer
     ) {
       lastRenderPosition.current = { x, y };
       renderNextImage(x, y);
