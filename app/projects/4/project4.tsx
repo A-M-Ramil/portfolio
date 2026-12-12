@@ -38,7 +38,7 @@ const Home = () => {
 
       <section
         ref={refB}
-        className={`h-[24vh] max-sm:h-[13vh] items-end max-sm:items-start   flex flex-col  ${sticky ? "sticky " : ""}`}
+        className={`h-[24vh] max-sm:h-[13vh] max-sm:!sticky max-sm:top-[calc(var(--nav-h)-6vh)] max-sm:z-40 max-sm:transition-colors max-sm:duration-300 items-end max-sm:items-start   flex flex-col  ${sticky ? "sticky max-sm:bg-black/70 max-sm:backdrop-blur-md" : ""}`}
       >
         <div
           // old: className="font-playfair text-[15vw] min-[460px]:text-[15vw] min-[520px]:text-[15vw] sm:text-[10vw] md:text-[10vw] lg:tracking-tighter lg:text-[8vw] md:justify-center 2xl:text-[6vw] flex items-end text-white h-[24vh]"

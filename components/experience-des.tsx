@@ -158,7 +158,7 @@ const Experience = ({ heading, imgSrc, subheading }: ExperienceProps) => {
             delayChildren: 0.25,
           }}
           // className="relative  block text-4xl font-bold text-darker/[0.7] transition-colors duration-500 group-hover:text-black md:text-6xl"
-          className="relative block text-left font-playfair text-4xl text-[#E5E5E5]/50 max-sm:text-[#E5E5E5]/85 transition-colors duration-500 group-hover:text-white md:text-6xl"
+          className="relative block text-left font-playfair text-4xl max-sm:text-[8vw] text-[#E5E5E5]/50 max-sm:text-[#E5E5E5]/85 transition-colors duration-500 group-hover:text-white md:text-6xl"
         >
           {heading.split("").map((l, i) => (
             <motion.span

@@ -43,6 +43,14 @@ export default function Menu() {
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
   const [time, setTime] = useState("");
+  // phones: the top bar gets a frosted background once the page has scrolled
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   // live Dhaka time for the bottom-right corner of the overlay
   useEffect(() => {
@@ -114,7 +122,15 @@ export default function Menu() {
     // <div className="menu-container z-auto " ref={container}>
     <div className="menu-container z-auto font-playfair" ref={container}>
       {/* <div className="menu-bar z-50"> */}
-      <div className="menu-bar z-50 mix-blend-difference">
+      {/* <div className="menu-bar z-50 mix-blend-difference"> */}
+      {/* colour inversion stays on tablet/desktop; on phones it is a frosted bar instead */}
+      <div
+        className={`menu-bar z-50 max-sm:!z-[100] sm:mix-blend-difference max-sm:transition-[background-color,border-color,backdrop-filter] max-sm:duration-300 max-sm:border-b ${
+          scrolled
+            ? "max-sm:bg-black/70 max-sm:backdrop-blur-md max-sm:border-[#E5E5E5]/10"
+            : "max-sm:border-transparent"
+        }`}
+      >
         {/* <div className="menu-logo z-9 text-1xl text-white">
           <FlipLink href={"/"}>Home</FlipLink>
         </div> */}

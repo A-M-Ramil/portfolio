@@ -9,7 +9,7 @@ export default function about() {
     <main
       // className=" bg-60
       // "
-      className=" bg-third relative overflow-hidden
+      className=" bg-third relative overflow-hidden max-sm:![overflow:clip]
    "
     >
       <div className="h-[4vh]">

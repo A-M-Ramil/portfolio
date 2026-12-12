@@ -32,7 +32,9 @@ export const HeroHighlight = ({
   return (
     <div
       className={cn(
-        "relative h-full flex items-center  justify-center w-full group",
+        // "relative h-full flex items-center  justify-center w-full group",
+        // named group, so wrapping a whole page doesn't trigger every other "group-hover" inside it
+        "relative h-full flex items-center  justify-center w-full group/highlight",
         containerClassName,
       )}
       onMouseMove={handleMouseMove}
@@ -40,7 +42,7 @@ export const HeroHighlight = ({
       <motion.div
         // className="pointer-events-none bg-dot-thick-darker  absolute inset-0 opacity-0 transition duration-300 group-hover:opacity-100"
         className={cn(
-          "pointer-events-none absolute inset-0 opacity-0 transition duration-300 group-hover:opacity-100",
+          "pointer-events-none absolute inset-0 opacity-0 transition duration-300 group-hover/highlight:opacity-100",
           dotClassName,
         )}
         style={{

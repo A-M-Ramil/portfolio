@@ -40,7 +40,7 @@ const Home = () => {
 
       <section
         ref={refB}
-        className={`h-[24vh] max-sm:h-[13vh] pt-2  flex flex-col items-end max-sm:items-start  ${sticky ? "sticky " : ""}`}
+        className={`h-[24vh] max-sm:h-[13vh] max-sm:!sticky max-sm:top-[calc(var(--nav-h)-6vh)] max-sm:z-40 max-sm:transition-colors max-sm:duration-300 pt-2  flex flex-col items-end max-sm:items-start  ${sticky ? "sticky max-sm:bg-black/70 max-sm:backdrop-blur-md" : ""}`}
       >
         {" "}
         <div
@@ -52,7 +52,7 @@ const Home = () => {
         </div>
         <Separator orientation="horizontal" />
       </section>
-      <section className="h-[77.00vh] mt-3 pt-3 no-scrollbar scroll-smooth overflow-y-auto">
+      <section className="h-[77.00vh] max-sm:!h-auto max-sm:![overflow:clip_visible] mt-3 pt-3 no-scrollbar scroll-smooth overflow-y-auto">
         <Project />
       </section>
     </div>

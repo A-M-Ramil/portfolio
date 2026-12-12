@@ -50,7 +50,9 @@ export const ModalTrigger = ({
   const { setOpen } = useModal();
   return (
     <motion.button
-      className={cn("w-[64rem] ", className)}
+      // className={cn("w-[64rem] ", className)}
+      // fixed 64rem (1024px) made the Experience list scroll sideways on phones/tablets
+      className={cn("w-[64rem] max-lg:w-full", className)}
       onClick={() => setOpen(true)}
     >
       {children}

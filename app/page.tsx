@@ -17,9 +17,12 @@ export default function Home() {
       <div className="h-[4vh] mb-2 ">
         <Menu />
       </div>
-      <div className="w-[100vw] max-h-[96vh]">
-        <Landing />
-      </div>
+      {/* hover dots, same as the Services page */}
+      <HeroHighlight dotClassName="bg-dot-thick-neutral-700" containerClassName="block" className="z-auto">
+        <div className="w-[100vw] max-h-[96vh]">
+          <Landing />
+        </div>
+      </HeroHighlight>
     </main>
   );
 }

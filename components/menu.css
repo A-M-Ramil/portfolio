@@ -101,3 +101,15 @@
     padding-top: 8em;
   }
 }
+
+/* phones: slimmer top bar; --nav-h is where the sticky page title parks under it */
+:root {
+  --nav-h: 3.5rem;
+}
+@media (max-width: 639px) {
+  .menu-bar,
+  .menu-overlay-bar {
+    height: var(--nav-h);
+    padding: 0 1.25em;
+  }
+}
